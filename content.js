@@ -24,5 +24,5 @@ const journey=[
 {title:"Stanford University",detail:"M.S. in Electrical Engineering"},
 {title:"East Palo Alto Academy",detail:"Dream Lab Manager · 2016–2019"},
 {title:"Stanford Graduate School of Education",detail:"Makery Manager"},
-{title:"Northwestern University",detail:"Ph.D. student in Learning Sciences and Computer Science · 2024–present"}
+{title:"Northwestern University",detail:"Ph.D. student in Computer Science + Learning Science · 2024–present"}
 ];
